@@ -72,6 +72,10 @@ app.set("trust proxy", 1);
 
 installCollectorV3Routes(app);
 
+app.get("/apps", securityHeaders, (_req, res) => {
+  res.sendFile(path.join(__dirname, "app-lab.html"));
+});
+
 app.get("/api/health", securityHeaders, (_req, res) => {
   res.setHeader("Cache-Control", "no-store");
   res.json({

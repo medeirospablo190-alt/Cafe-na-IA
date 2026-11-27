@@ -27,3 +27,7 @@ npm install
 npm run check
 npm test
 ```
+
+## App Lab
+
+O catálogo público fica em `/apps`. Para lançar um app, publique uma [release](https://github.com/medeirospablo190-alt/Cafe-na-IA/releases/new) com o nome do aplicativo no título, a versão na tag, a descrição no corpo e ao menos um `.apk` anexado. O catálogo mostra cada release estável e seus APKs após recarregar a página. Os downloads são servidos pelo GitHub.
